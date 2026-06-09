@@ -1,0 +1,58 @@
+======================================================================
+RAHUL SHARMA - SENIOR AI & CLOUD SOLUTIONS ENGINEER
+======================================================================
+Email: rahul.sharma@example.com | Phone: +91 98765 43210
+Location: Bangalore, India | LinkedIn: linkedin.com/in/rahul-sharma-ai
+
+----------------------------------------------------------------------
+PROFESSIONAL OBJECTIVE
+----------------------------------------------------------------------
+Highly accomplished, certified Senior AI Engineer specializing in the 
+Microsoft Azure cloud ecosystem, generative AI solutions, and enterprise 
+unified data analytics architectures. Proven track record of designing 
+robust RAG pipelines and migrating large-scale data infrastructures 
+into Microsoft Fabric and Synapse Analytics.
+
+----------------------------------------------------------------------
+TECHNICAL CERTIFICATIONS
+----------------------------------------------------------------------
+* Microsoft Certified: Azure AI Engineer Associate (AI-102)
+* Microsoft Certified: Azure Data Engineer Associate (DP-203)
+
+----------------------------------------------------------------------
+TECHNICAL SKILLS
+----------------------------------------------------------------------
+* AI & Cloud Platforms: Azure AI Foundry, Azure AI Studio, Azure OpenAI 
+  Service, Prompt Flow, Azure Cognitive Search, Vector Databases
+* Data Engineering: Microsoft Fabric (OneLake, Data Factory, Data 
+  Warehouse, Real-Time Analytics), Azure Synapse Analytics, Delta Lake
+* Languages & Frameworks: Python, SQL, LangChain, Semantic Kernel, 
+  PySpark, TypeScript
+* Devops & Tools: Git, Azure DevOps, Docker, CI/CD pipelines
+
+----------------------------------------------------------------------
+PROFESSIONAL EXPERIENCE
+----------------------------------------------------------------------
+Lead AI Engineer | CloudTech Solutions                  2024 - Present
+* Architected and deployed an enterprise-grade Retrieval-Augmented 
+  Generation (RAG) system using Azure OpenAI Service and Azure AI Foundry, 
+  improving internal corporate knowledge retrieval speeds by 40%.
+* Utilized Azure AI Prompt Flow to orchestrate, evaluate, and fine-tune 
+  LLM prompt logic, minimizing hallucination rates to less than 2%.
+* Formulated scalable vector search structures using Azure Cognitive Search 
+  integrated seamlessly with operational backend data frameworks.
+
+Senior Cloud Data & AI Developer | DataVantage Corp     2022 - 2024
+* Led a comprehensive migration strategy transferring legacy on-premises 
+  data warehouses into a unified Microsoft Fabric OneLake environment.
+* Configured robust end-to-end ETL pipelines inside Azure Synapse Analytics 
+  and Azure Data Factory to process over 5TB of unstructured text data.
+* Collaborated closely with machine learning teams to serve highly structured, 
+  clean data layers optimized directly for production-ready LLM ingestion.
+
+----------------------------------------------------------------------
+EDUCATION
+----------------------------------------------------------------------
+Bachelor of Technology in Computer Science & Engineering
+Adani University | Graduation Year: 2022
+======================================================================

@@ -1,0 +1,55 @@
+======================================================================
+ANANYA IYER - PRINCIPAL DATA ARCHITECT
+======================================================================
+Email: ananya.iyer@example.com | Phone: +91 97234 56789
+Location: Hyderabad, India | LinkedIn: linkedin.com/in/ananya-iyer-data
+
+----------------------------------------------------------------------
+PROFESSIONAL OBJECTIVE
+----------------------------------------------------------------------
+Expert Enterprise Data Engineer and Solutions Architect with extensive 
+specialization in data warehousing, big data streaming frameworks, 
+and end-to-end enterprise analytics pipelines built natively within 
+the Microsoft data ecosystem.
+
+----------------------------------------------------------------------
+TECHNICAL CERTIFICATIONS
+----------------------------------------------------------------------
+* Microsoft Certified: Azure Data Engineer Associate (DP-203)
+
+----------------------------------------------------------------------
+TECHNICAL SKILLS
+----------------------------------------------------------------------
+* Data Architecture: Microsoft Fabric, Azure Synapse Analytics, Azure 
+  Data Factory, OneLake, T-SQL, Delta Lake, Storage Accounts
+* Big Data & Analytics: Azure Databricks, Apache Spark, PySpark, Power BI
+* Languages & Databases: SQL, Python, Scala, PL/SQL, CosmosDB
+* Architecture Methodologies: Medallion Architecture (Bronze/Silver/Gold), 
+  Data Lakehouse Model, Star Schema Design, ETL/ELT optimization
+
+----------------------------------------------------------------------
+PROFESSIONAL EXPERIENCE
+----------------------------------------------------------------------
+Principal Data Architect | CoreData Systems              2023 - Present
+* Orchestrated the complete organizational rollout of Microsoft Fabric, 
+  successfully consolidating 4 isolated legacy business databases into a 
+  singular, high-performance OneLake ecosystem.
+* Authored complex, optimized data pipelines within Azure Synapse Analytics 
+  using PySpark and advanced T-SQL to ingest 10M+ daily transactional rows.
+* Designed multi-layered Delta Lake structures utilizing Medallion 
+  standards to serve sanitized, low-latency analytical data.
+
+Senior Data Engineer | Enterprise Solutions Inc         2021 - 2023
+* Built complex ETL/ELT orchestration routines inside Azure Data Factory, 
+  aggregating massive data shards from global business applications.
+* Partnered tightly with corporate Business Intelligence teams to construct 
+  semantic layers feeding interactive enterprise Power BI dashboards.
+* Implemented strict data governance, column-level security compliance, 
+  and access control roles across cloud data lake environments.
+
+----------------------------------------------------------------------
+EDUCATION
+----------------------------------------------------------------------
+Bachelor of Technology in Computer Science & Engineering
+BITS Pilani | Graduation Year: 2021
+======================================================================

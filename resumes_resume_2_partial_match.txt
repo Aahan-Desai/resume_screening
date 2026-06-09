@@ -1,0 +1,53 @@
+======================================================================
+PRIYANCK PATEL - AI DEVELOPER
+======================================================================
+Email: priyanck.patel@example.com | Phone: +91 98989 12345
+Location: Ahmedabad, India | LinkedIn: linkedin.com/in/priyanck-patel
+
+----------------------------------------------------------------------
+PROFESSIONAL OBJECTIVE
+----------------------------------------------------------------------
+Innovative and driven AI Developer with 3+ years of experience engineering 
+machine learning models, deep learning architectures, and conversational 
+AI agents utilizing modern open-source toolkits and cloud platforms.
+
+----------------------------------------------------------------------
+TECHNICAL CERTIFICATIONS
+----------------------------------------------------------------------
+* AWS Certified Cloud Practitioner
+
+----------------------------------------------------------------------
+TECHNICAL SKILLS
+----------------------------------------------------------------------
+* Artificial Intelligence: OpenAI API, Hugging Face Transformers, 
+  PyTorch, TensorFlow, LangChain, LlamaIndex, Vector Embeddings
+* Cloud & Data Platforms: AWS (S3, EC2, Lambda, RDS), PostgreSQL, 
+  MongoDB, Apache Spark, Redis
+* Languages & Core Skills: Python, SQL, C++, JavaScript, RESTful APIs
+* DevOps & Version Control: Git, GitHub Actions, Docker, Linux Systems
+
+----------------------------------------------------------------------
+PROFESSIONAL EXPERIENCE
+----------------------------------------------------------------------
+AI Developer | Nexus Innovations                        2024 - Present
+* Developed custom enterprise chatbot interfaces and automated support 
+  agents leveraging the open-source OpenAI API and LangChain framework.
+* Configured state-of-the-art vector embedding storage pipelines using 
+  LlamaIndex and MongoDB to process unstructured customer feedback data.
+* Maintained and refactored underlying application repositories using 
+  Python, maximizing code reusability across three core software products.
+
+Software Engineer (Machine Learning) | TechKraft Labs   2023 - 2024
+* Managed, monitored, and scaled machine learning microservices hosted 
+  on AWS EC2 instances, leveraging Docker containers for reliable isolation.
+* Conducted continuous performance optimization workflows for SQL database 
+  schemas, minimizing multi-join API query response latency by 25%.
+* Developed structured data preprocessing modules and standalone analytics 
+  scripts written in Python and integrated with Apache Spark batches.
+
+----------------------------------------------------------------------
+EDUCATION
+----------------------------------------------------------------------
+Bachelor of Engineering in Information Technology
+Gujarat Technological University | Graduation Year: 2023
+======================================================================

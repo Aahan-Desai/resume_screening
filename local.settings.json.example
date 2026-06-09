@@ -1,0 +1,15 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "PYTHON_ENABLE_INIT_INDEXING": "1",
+    "AZURE_OPENAI_API_VERSION": "2024-08-01-preview",
+    "AZURE_OPENAI_ENDPOINT": "https://ai-resource-jinit.cognitiveservices.azure.com/",
+    "AZURE_OPENAI_KEY": "<AZURE_OPENAI_KEY>",
+    "AZURE_OPENAI_DEPLOYMENT": "gpt-5-mini",
+    "AZURE_DOCUMENT_INTELLIGENCE_ENDPOINT": "https://docintaahan.cognitiveservices.azure.com/",
+    "AZURE_DOCUMENT_INTELLIGENCE_KEY": "<AZURE_DOCUMENT_INTELLIGENCE_KEY>"
+  }
+}

@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+env/
+venv/
+\.env
+local.settings.json
+local.setting.json
+.vscode/
+.pytest_cache/
+*.py[cod]
+*.msi
+*.zip
+AzureFunctionsCoreTools.msi
+*.pyo
+/.mypy_cache/
+/.cache/
