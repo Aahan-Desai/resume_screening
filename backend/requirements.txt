@@ -1,0 +1,20 @@
+# azure-functions
+# azurefunctions-extensions-http-fastapi
+
+# openai
+
+# python-dotenv
+
+# azure-ai-documentintelligence
+# azure-core
+
+# pydantic
+aiohttp
+fastapi
+uvicorn[standard]
+python-dotenv
+openai
+azure-ai-documentintelligence
+azure-core
+pydantic
+python-multipart

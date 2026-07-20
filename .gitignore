@@ -2,7 +2,7 @@ __pycache__/
 .venv/
 env/
 venv/
-\.env
+.env
 local.settings.json
 local.setting.json
 .vscode/
@@ -14,3 +14,8 @@ AzureFunctionsCoreTools.msi
 *.pyo
 /.mypy_cache/
 /.cache/
+.azurite/
+__blobstorage__/
+__queuestorage__/
+__azurite_db_*.json
+secrets_backup/

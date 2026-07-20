@@ -6,7 +6,7 @@ import time
 
 tf.set_page_config(page_title="OCR Enabled AI Screener", page_icon="💼", layout="wide")
 
-BACKEND_URL = "http://127.0.0.1:7071/api/stream-evaluate"
+BACKEND_URL = "http://backend:8000/stream-evaluate"
 DEFAULT_JD = """### Job Title: Senior AI & Cloud Solutions Engineer...""" # Keep your default JD here
 
 tf.title("💼 Enterprise OCR Resume Screening Assistant")
@@ -43,12 +43,25 @@ with col2:
                     form_data = {"job_description": job_desc}
                     
                     # Make the network request streaming the form content
+                    # response = requests.post(
+                    #     BACKEND_URL, 
+                    #     data=form_data, 
+                    #     files=form_files, 
+                    #     stream=True
+                    # )
                     response = requests.post(
-                        BACKEND_URL, 
-                        data=form_data, 
-                        files=form_files, 
-                        stream=True
+                        BACKEND_URL,
+                        data=form_data,
+                        files=form_files,
+                        stream=True,
+                        timeout=300
                     )
+
+                    if response.status_code != 200:
+                        error_text = response.text
+                        raise Exception(
+                            f"Backend returned {response.status_code}: {error_text}"
+                        )
                     
                     status_box.info("⏳ OCR complete! Backend is streaming reasoning tokens from Azure OpenAI...")
                     

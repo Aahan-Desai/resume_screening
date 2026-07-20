@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+
+.azurite
+__blobstorage__
+__queuestorage__
+
+.git
+.gitignore
+
+secrets_backup

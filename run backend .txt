@@ -1,0 +1,10 @@
+docker run -d `
+  --name fastapi-backend-v2 `
+  -p 8000:8000 `
+  -e AZURE_OPENAI_ENDPOINT="https://your-openai-resource.cognitiveservices.azure.com/" `
+  -e AZURE_OPENAI_KEY="your-openai-key" `
+  -e AZURE_OPENAI_DEPLOYMENT="your-deployment-name" `
+  -e AZURE_OPENAI_API_VERSION="2025-04-01-preview" `
+  -e AZURE_DOCUMENT_INTELLIGENCE_ENDPOINT="https://your-doc-intelligence-resource.cognitiveservices.azure.com/" `
+  -e AZURE_DOCUMENT_INTELLIGENCE_KEY="your-document-intelligence-key" `
+  resume-backend-fastapi:v1
